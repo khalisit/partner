@@ -51,10 +51,10 @@ ${message.content}`)
 client.on('ready', () => {
 console.log(`ON ${client.guilds.size} Servers`);
 console.log(`Logged in as ${client.user.tag}!`);
-client.user.setGame(**`ریکلام بۆمن بنێرە`**) 
+client.user.setGame(`ریکلام بۆمن بنێرە`) 
 });
 
 
 
 
-client.login("ODkzMTI3MTQ3MjgyMTA4NDk3.YVW7eQ.9o_fW1qpi_w6qvJcATQ7Gu_uFmY");// Token Lera Dane
+client.login("ODkzMTI3MTQ3MjgyMTA4NDk3.YVW7eQ.xOb8P_PspaLaLq48r1uV8-il-rw");// Token Lera Dane

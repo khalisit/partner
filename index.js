@@ -36,9 +36,9 @@ if(message.channel.type === 'dm') {
 
 if (message.content.startsWith("https://discord.gg/")) {
     
-  message.author.send(` دانرا تۆش ڕیکلامەکە بکە lera Link Dane`) // لینکی سێرڤەری خۆت لیرە دابنی بە هەتا هەتای بێت
+  message.author.send(`** ریکلامەکە کرا تۆش بیکە ، ئەگەر نەیکەیت ئێمەش رەشیدەکەینەوە.!** https://discord.gg/6ghxTTUNPk`) // لینکی سێرڤەری خۆت لیرە دابنی بە هەتا هەتای بێت
     
-  client.channels.get("id Channel ").send(
+  client.channels.get("889996967848063018").send(
 `> By: <@${message.author.id}> ✅ 
 ${message.content}`)
 }
@@ -57,4 +57,4 @@ client.user.setGame(`Monty404 is here`)
 
 
 
-client.login("");// Token Lera Dane
+client.login("ODkzMTI3MTQ3MjgyMTA4NDk3.YVW7eQ.9o_fW1qpi_w6qvJcATQ7Gu_uFmY");// Token Lera Dane

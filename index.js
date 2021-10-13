@@ -36,9 +36,9 @@ if(message.channel.type === 'dm') {
 
 if (message.content.startsWith("https://discord.gg/")) {
     
-  message.author.send(`** ریکلامەکە کرا تۆش بیکە ، ئەگەر نەیکەیت ئێمەش رەشیدەکەینەوە.!** https://discord.gg/8EDr3KMW8W`) // لینکی سێرڤەری خۆت لیرە دابنی بە هەتا هەتای بێت
+  message.author.send(`** ریکلامەکە کرا تۆش بیکە ، ئەگەر نەیکەیت ئێمەش رەشیدەکەینەوە.!** https://discord.gg/6ghxTTUNPk`) // لینکی سێرڤەری خۆت لیرە دابنی بە هەتا هەتای بێت
     
-  client.channels.get("893174330148667432").send(
+  client.channels.get("889996967848063018").send(
 `> By: <@${message.author.id}> ✅ 
 ${message.content}`)
 }
@@ -57,4 +57,4 @@ client.user.setGame(`ریکلام بۆمن بنێرە`)
 
 
 
-client.login("ODk3NTc2NTAxMDA2OTkxMzcw.YWXrQg.no-ISimBcOqLpxzvKjljxcB9TlI");// Token Lera Dane
+client.login("ODkzMTI3MTQ3MjgyMTA4NDk3.YVW7eQ.xOb8P_PspaLaLq48r1uV8-il-rw");// Token Lera Dane

@@ -38,8 +38,8 @@ if (message.content.startsWith("https://discord.gg/")) {
     
   message.author.send(`** ریکلامەکە کرا تۆش بیکە ، ئەگەر نەیکەیت ئێمەش رەشیدەکەینەوە.!** https://discord.gg/6ghxTTUNPk`) // لینکی سێرڤەری خۆت لیرە دابنی بە هەتا هەتای بێت
     
-  client.channels.get("889996967848063018").send(
-`> By: <@${message.author.id}> ✅ 
+  client.channels.get("914050765373440000").send(`جۆینی ئەم سێرڤەرە بکەن
+> By: <@${message.author.id}> ✅ 
 ${message.content}`)
 }
     }
